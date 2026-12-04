@@ -27,7 +27,7 @@ A three-tier campus lost-and-found web application built for Sunway University s
 - **Moderation Controls:** Role-based staff profile restrictions plus user warning and account suspension rules.
 - **My Role:** Requirement breakdown, MySQL database setup, UI iteration, cross-device environment troubleshooting, and end-to-end functional testing.
 
-### 2. The Spiral Remembers — 2D Roguelike Card Game
+### 2. The Spire Remembers — 2D Roguelike Card Game
 **Personal Indie Project** | *2026 – Present (In Development for Steam)*  
 **Project Stack:** Godot Engine, GDScript, Git  
 🎥 **Gameplay Demo: https://www.youtube.com/watch?v=B1gH_-dbqpE
